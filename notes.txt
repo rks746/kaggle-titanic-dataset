@@ -1,0 +1,12 @@
+Data Analysis Process
+
+1. Asking the right questions
+2. Data preprocesssing 
+3. Exploratory data analysis (EDA)
+4. Drawing conclusions 
+5. Conveying results 
+
+label encoding 
+multi colinearity 
+
+to improve accuracy, drop Fare
